@@ -58,7 +58,7 @@ Antes da faculdade, passei um ano em atendimento em ambiente de alta demanda, us
 
 ---
 
-## Formação e certificados
+## Formação certificados
 
 - **Engenharia de Software** (2026 – 2030, cursando): UMC, Universidade de Mogi das Cruzes
 - **Python Básico**: Fundação Bradesco, 2026
