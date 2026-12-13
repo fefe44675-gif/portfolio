@@ -2,7 +2,7 @@
   "meta": {
     "title": "Felipe de Almeida Silva | Desenvolvedor em formação",
     "description": "Portfólio de Felipe de Almeida Silva, estudante de Engenharia de Software na UMC: banco de dados, Python e SQL.",
-    "url": ""
+    "url": "https://felipesilva-dev.vercel.app"
   },
   "nav": {
     "brand": "Felipe Silva",
@@ -13,7 +13,7 @@
     "contact": "Contato"
   },
   "contact": {
-    "email": "",
+    "email": "fefe44675@gmail.com",
     "github": "https://github.com/fefe44675-gif",
     "linkedin": "https://linkedin.com/in/felipefelps"
   },
