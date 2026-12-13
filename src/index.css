@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #101314;
+  --color-surface: #171b1d;
+  --color-line: #293032;
+  --color-fg: #e8edeb;
+  --color-muted: #9aa6a2;
+  --color-accent: #34c78a;
+  --font-sans: "Schibsted Grotesk Variable", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 4rem; color-scheme: dark; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition-duration: 0.01ms !important; }
+  }
+  body { @apply bg-ink font-sans text-fg antialiased; }
+  :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
+  main:focus { outline: none; }
+  ::selection { background: var(--color-accent); color: var(--color-ink); }
+  h1, h2, h3, h4, p { overflow-wrap: break-word; }
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+  .section { @apply border-t border-line py-20 lg:py-28; }
+  .split { @apply grid gap-10 lg:grid-cols-[1fr_2fr] lg:gap-16; }
+  .h2 { @apply text-3xl font-bold leading-tight tracking-tight text-balance sm:text-4xl; }
+  .h3 { @apply mb-2 text-xl font-semibold; }
+  .entry { @apply grid gap-1 border-b border-line py-6 sm:grid-cols-[8rem_1fr] sm:gap-6; }
+  .bullet { @apply relative pl-5 before:absolute before:left-0 before:top-[0.65em] before:size-1.5 before:bg-accent; }
+  .chip { @apply rounded-md border border-line px-3 py-1.5 text-sm text-fg transition-colors hover:border-accent/60; }
+  .btn { @apply inline-flex min-h-12 items-center gap-2 rounded-lg border px-5 font-semibold transition duration-200 hover:-translate-y-0.5 active:translate-y-0; }
+  .btn-solid { @apply border-accent bg-accent text-ink hover:bg-accent/85; }
+  .btn-ghost { @apply border-line hover:border-accent hover:text-accent; }
+  .link { @apply inline-flex items-center gap-2 text-muted transition-colors hover:text-accent; }
+  .nav-link { @apply text-sm text-muted transition-colors hover:text-fg aria-[current]:text-accent; }
+  .skip { @apply sr-only z-50 rounded bg-accent px-3 py-2 text-ink focus:not-sr-only focus:fixed focus:left-3 focus:top-3; }
+  .tool { @apply inline-flex size-6 cursor-pointer items-center justify-center rounded border border-line text-xs text-muted hover:border-accent hover:text-accent disabled:cursor-default disabled:opacity-30; }
+  .add { @apply m-1 inline-flex cursor-pointer items-center gap-1.5 rounded-md border border-dashed border-line px-2.5 py-1 text-sm font-normal text-muted hover:border-accent hover:text-accent focus-within:border-accent; }
+  .filter { @apply min-h-9 cursor-pointer rounded-full border border-line px-3.5 text-sm text-muted transition hover:border-accent hover:text-fg active:scale-95 aria-pressed:border-accent aria-pressed:bg-accent aria-pressed:text-ink; }
+  .rain { opacity: 0.28; mask-image: linear-gradient(transparent, #000 15%, #000 80%, transparent); }
+  @media (min-width: 1024px) {
+    .rain { opacity: 1; mask-image: linear-gradient(90deg, rgb(0 0 0 / 0.1) 30%, rgb(0 0 0 / 0.3) 50%, #000 66%); }
+  }
+  .spot { background-image: radial-gradient(22rem circle at var(--x, -30rem) var(--y, -30rem), rgb(52 199 138 / 0.14), transparent 70%); }
+  .edit-only { display: none; }
+  .editing .edit-only { display: inline-flex; }
+  .editable { @apply min-w-4 cursor-text rounded-sm outline-1 outline-dashed outline-offset-2 outline-fg/20 hover:outline-accent/70 focus:bg-surface focus:outline-accent; }
+}

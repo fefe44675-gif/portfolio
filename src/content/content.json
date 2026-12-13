@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "title": "Felipe de Almeida Silva | Desenvolvedor em formação",
+    "description": "Portfólio de Felipe de Almeida Silva, estudante de Engenharia de Software na UMC: banco de dados, Python e SQL.",
+    "url": ""
+  },
+  "nav": {
+    "brand": "Felipe Silva",
+    "about": "Sobre",
+    "skills": "Tecnologias",
+    "project": "Projeto",
+    "path": "Trajetória",
+    "contact": "Contato"
+  },
+  "contact": {
+    "email": "",
+    "github": "https://github.com/fefe44675-gif",
+    "linkedin": "https://linkedin.com/in/felipefelps"
+  },
+  "hero": {
+    "name": "Felipe de Almeida Silva",
+    "role": "Desenvolvedor em formação | Software Engineering Student",
+    "location": "Ferraz de Vasconcelos, SP, Brasil",
+    "intro": "Sou curioso por natureza e gosto de transformar ideias em soluções. Estou construindo minha trajetória em tecnologia, explorando programação, banco de dados e desenvolvimento de software.",
+    "primary": "Conheça meus projetos",
+    "secondary": "Entrar em contato"
+  },
+  "about": {
+    "title": "Antes do código, o balcão",
+    "paragraphs": [
+      "Passei um ano em uma padaria, entre atendimento ao público e um sistema ERP usado para controlar estoque e emitir notas fiscais. Ali vi que um sistema só funciona quando acompanha a rotina de quem o usa, inclusive na hora do movimento.",
+      "Foi essa experiência que me aproximou de sistemas de gestão. Hoje estudo Engenharia de Software na UMC e levo para os projetos a mesma pergunta: que problema isto resolve para a pessoa do outro lado da tela?",
+      "Aprendo praticando: modelo dados, escrevo consultas e resolvo problemas até entender por que a solução funciona."
+    ]
+  },
+  "skills": {
+    "title": "Tecnologias e conhecimentos",
+    "note": "O que estudo e pratico hoje, sem classificação de nível.",
+    "groups": [
+      {
+        "name": "Linguagens",
+        "items": [
+          "Python",
+          "SQL",
+          "JavaScript"
+        ]
+      },
+      {
+        "name": "Banco de dados",
+        "items": [
+          "PostgreSQL",
+          "MySQL",
+          "Modelagem MER/DER"
+        ]
+      },
+      {
+        "name": "Desenvolvimento",
+        "items": [
+          "HTML",
+          "CSS"
+        ]
+      },
+      {
+        "name": "Fundamentos",
+        "items": [
+          "Lógica de programação",
+          "Algoritmos",
+          "Estruturas de dados"
+        ]
+      },
+      {
+        "name": "Outros conhecimentos",
+        "items": [
+          "Git",
+          "GitHub",
+          "Redes",
+          "Sistemas operacionais"
+        ]
+      }
+    ]
+  },
+  "project": {
+    "title": "Projeto",
+    "name": "PsClin",
+    "subtitle": "Projeto acadêmico em grupo na UMC",
+    "summary": "Trabalho de banco de dados. Os detalhes e a documentação são mantidos em sigilo.",
+    "tags": [
+      "PostgreSQL",
+      "SQL",
+      "Trabalho em grupo"
+    ]
+  },
+  "path": {
+    "title": "Trajetória",
+    "educationTitle": "Formação",
+    "education": [
+      {
+        "course": "Engenharia de Software",
+        "school": "UMC, Universidade de Mogi das Cruzes",
+        "period": "2026–2030",
+        "status": "Em andamento, 2º semestre"
+      }
+    ],
+    "certificatesTitle": "Certificados e eventos",
+    "certificates": [
+      {
+        "name": "Python Básico",
+        "issuer": "Fundação Bradesco",
+        "year": "2026"
+      },
+      {
+        "name": "Administrando Banco de Dados",
+        "issuer": "Fundação Bradesco",
+        "year": "2026"
+      },
+      {
+        "name": "Programação e Fundamentos",
+        "issuer": "Alura",
+        "year": "2024"
+      },
+      {
+        "name": "Summit 2026",
+        "issuer": "UMC",
+        "year": "2026"
+      }
+    ]
+  },
+  "closing": {
+    "title": "Vamos conversar sobre estágio?",
+    "text": "Se a sua equipe tem uma vaga de entrada em tecnologia, ficarei feliz em apresentar o que estou aprendendo.",
+    "emailButton": "Enviar e-mail",
+    "linkedinButton": "Acessar meu LinkedIn",
+    "footer": "Felipe de Almeida Silva, Ferraz de Vasconcelos, SP"
+  }
+}
